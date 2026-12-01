@@ -1,0 +1,75 @@
+﻿Region,Fuel_Type,Price_Records,Station_Count,Average_Price
+Grand Est,E10,581,581,1.941
+Centre-Val de Loire,E10,314,314,1.932
+Bourgogne-Franche-Comté,E10,372,372,1.927
+Auvergne-Rhône-Alpes,E10,903,903,1.923
+Île-de-France,E10,640,640,1.92
+Occitanie,E10,746,746,1.913
+Provence-Alpes-Côte d'Azur,E10,573,573,1.911
+Normandie,E10,378,378,1.908
+Nouvelle-Aquitaine,E10,782,782,1.905
+Hauts-de-France,E10,578,578,1.901
+Pays de la Loire,E10,378,378,1.894
+Bretagne,E10,389,389,1.875
+Île-de-France,E85,272,272,0.918
+Bourgogne-Franche-Comté,E85,109,109,0.909
+Provence-Alpes-Côte d'Azur,E85,263,263,0.907
+Auvergne-Rhône-Alpes,E85,302,302,0.906
+Centre-Val de Loire,E85,104,104,0.901
+Grand Est,E85,211,211,0.9
+Occitanie,E85,306,306,0.895
+Normandie,E85,130,130,0.891
+Hauts-de-France,E85,239,239,0.884
+Bretagne,E85,109,109,0.868
+Nouvelle-Aquitaine,E85,280,280,0.865
+Pays de la Loire,E85,126,126,0.856
+Occitanie,GPLc,106,106,1.108
+Auvergne-Rhône-Alpes,GPLc,110,110,1.103
+Île-de-France,GPLc,86,86,1.1
+Bourgogne-Franche-Comté,GPLc,46,46,1.099
+Nouvelle-Aquitaine,GPLc,121,121,1.09
+Provence-Alpes-Côte d'Azur,GPLc,69,69,1.088
+Centre-Val de Loire,GPLc,40,40,1.082
+Grand Est,GPLc,95,95,1.079
+Hauts-de-France,GPLc,60,60,1.071
+Normandie,GPLc,45,45,1.07
+Pays de la Loire,GPLc,62,62,1.065
+Bretagne,GPLc,35,35,1.043
+Corse,Gazole,44,44,2.189
+Bourgogne-Franche-Comté,Gazole,488,488,2.064
+Île-de-France,Gazole,753,753,2.063
+Grand Est,Gazole,697,697,2.062
+Auvergne-Rhône-Alpes,Gazole,1137,1137,2.06
+Provence-Alpes-Côte d'Azur,Gazole,676,676,2.052
+Occitanie,Gazole,946,946,2.048
+Centre-Val de Loire,Gazole,373,373,2.036
+Nouvelle-Aquitaine,Gazole,949,949,2.028
+Normandie,Gazole,492,492,2.024
+Hauts-de-France,Gazole,689,689,2.022
+Pays de la Loire,Gazole,482,482,2.008
+Bretagne,Gazole,480,480,1.987
+Bourgogne-Franche-Comté,SP95,139,139,2.006
+Corse,SP95,51,51,1.993
+Grand Est,SP95,147,147,1.993
+Auvergne-Rhône-Alpes,SP95,290,290,1.985
+Provence-Alpes-Côte d'Azur,SP95,116,116,1.979
+Occitanie,SP95,214,214,1.969
+Centre-Val de Loire,SP95,91,91,1.966
+Normandie,SP95,127,127,1.962
+Pays de la Loire,SP95,130,130,1.961
+Île-de-France,SP95,103,103,1.961
+Hauts-de-France,SP95,113,113,1.958
+Nouvelle-Aquitaine,SP95,259,259,1.954
+Bretagne,SP95,146,146,1.937
+Bourgogne-Franche-Comté,SP98,352,352,2.047
+Grand Est,SP98,551,551,2.041
+Auvergne-Rhône-Alpes,SP98,869,869,2.03
+Centre-Val de Loire,SP98,316,316,2.026
+Île-de-France,SP98,588,588,2.021
+Occitanie,SP98,668,668,2.019
+Provence-Alpes-Côte d'Azur,SP98,523,523,2.016
+Nouvelle-Aquitaine,SP98,725,725,2.011
+Hauts-de-France,SP98,562,562,2.004
+Normandie,SP98,384,384,2.004
+Pays de la Loire,SP98,386,386,2.0
+Bretagne,SP98,369,369,1.981

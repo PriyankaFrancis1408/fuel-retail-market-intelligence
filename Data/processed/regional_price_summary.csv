@@ -1,0 +1,75 @@
+﻿Région,Carburant,Record_Count,Station_Count,Average_Price,Median_Price
+Auvergne-Rhône-Alpes,E10,905,905,1.923,1.899
+Auvergne-Rhône-Alpes,E85,303,303,0.906,0.899
+Auvergne-Rhône-Alpes,GPLc,110,110,1.103,1.099
+Auvergne-Rhône-Alpes,Gazole,1139,1139,2.06,2.035
+Auvergne-Rhône-Alpes,SP95,291,291,1.985,1.987
+Auvergne-Rhône-Alpes,SP98,872,872,2.03,1.999
+Bourgogne-Franche-Comté,E10,372,372,1.927,1.908
+Bourgogne-Franche-Comté,E85,109,109,0.909,0.894
+Bourgogne-Franche-Comté,GPLc,46,46,1.099,1.104
+Bourgogne-Franche-Comté,Gazole,489,489,2.064,2.04
+Bourgogne-Franche-Comté,SP95,140,140,2.008,1.99
+Bourgogne-Franche-Comté,SP98,353,353,2.047,2.012
+Bretagne,E10,390,390,1.875,1.865
+Bretagne,E85,109,109,0.868,0.859
+Bretagne,GPLc,35,35,1.043,1.049
+Bretagne,Gazole,481,481,1.988,1.969
+Bretagne,SP95,146,146,1.937,1.923
+Bretagne,SP98,370,370,1.981,1.97
+Centre-Val de Loire,E10,314,314,1.932,1.915
+Centre-Val de Loire,E85,104,104,0.901,0.881
+Centre-Val de Loire,GPLc,40,40,1.082,1.056
+Centre-Val de Loire,Gazole,374,374,2.036,1.999
+Centre-Val de Loire,SP95,92,92,1.966,1.965
+Centre-Val de Loire,SP98,317,317,2.026,1.995
+Corse,Gazole,45,45,2.189,2.185
+Corse,SP95,51,51,1.993,1.99
+Grand Est,E10,581,581,1.941,1.929
+Grand Est,E85,211,211,0.9,0.892
+Grand Est,GPLc,95,95,1.079,1.069
+Grand Est,Gazole,697,697,2.062,2.044
+Grand Est,SP95,147,147,1.993,1.989
+Grand Est,SP98,551,551,2.041,2.019
+Hauts-de-France,E10,578,578,1.901,1.886
+Hauts-de-France,E85,240,240,0.884,0.875
+Hauts-de-France,GPLc,60,60,1.071,1.064
+Hauts-de-France,Gazole,691,691,2.022,1.998
+Hauts-de-France,SP95,113,113,1.958,1.949
+Hauts-de-France,SP98,562,562,2.004,1.989
+Normandie,E10,378,378,1.908,1.89
+Normandie,E85,130,130,0.891,0.879
+Normandie,GPLc,45,45,1.07,1.049
+Normandie,Gazole,495,495,2.025,1.997
+Normandie,SP95,129,129,1.963,1.959
+Normandie,SP98,387,387,2.004,1.99
+Nouvelle-Aquitaine,E10,783,783,1.905,1.889
+Nouvelle-Aquitaine,E85,280,280,0.865,0.858
+Nouvelle-Aquitaine,GPLc,121,121,1.09,1.095
+Nouvelle-Aquitaine,Gazole,949,949,2.028,1.999
+Nouvelle-Aquitaine,SP95,259,259,1.954,1.949
+Nouvelle-Aquitaine,SP98,725,725,2.011,1.99
+Occitanie,E10,750,750,1.913,1.899
+Occitanie,E85,306,306,0.895,0.879
+Occitanie,GPLc,106,106,1.108,1.102
+Occitanie,Gazole,949,949,2.048,2.029
+Occitanie,SP95,217,217,1.969,1.959
+Occitanie,SP98,675,675,2.019,1.998
+Pays de la Loire,E10,379,379,1.894,1.869
+Pays de la Loire,E85,126,126,0.856,0.858
+Pays de la Loire,GPLc,62,62,1.065,1.052
+Pays de la Loire,Gazole,484,484,2.009,1.979
+Pays de la Loire,SP95,131,131,1.961,1.956
+Pays de la Loire,SP98,387,387,2.0,1.985
+Provence-Alpes-Côte d'Azur,E10,573,573,1.911,1.899
+Provence-Alpes-Côte d'Azur,E85,264,264,0.911,0.906
+Provence-Alpes-Côte d'Azur,GPLc,69,69,1.088,1.069
+Provence-Alpes-Côte d'Azur,Gazole,680,680,2.053,2.039
+Provence-Alpes-Côte d'Azur,SP95,119,119,1.979,1.969
+Provence-Alpes-Côte d'Azur,SP98,525,525,2.016,1.99
+Île-de-France,E10,640,640,1.92,1.909
+Île-de-France,E85,272,272,0.918,0.919
+Île-de-France,GPLc,86,86,1.1,1.104
+Île-de-France,Gazole,753,753,2.063,2.052
+Île-de-France,SP95,104,104,1.961,1.946
+Île-de-France,SP98,588,588,2.021,1.99
